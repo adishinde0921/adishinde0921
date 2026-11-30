@@ -3,12 +3,12 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=230&section=header&text=Aditya%20Shinde&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20React%20Developer&descAlignY=57&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=230&section=header&text=Aditya%20Shinde&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Java%20Developer%20%7C%20React%20Developer&descAlignY=57&descSize=18"/>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Hello+Everyone!+I'm+Aditya+Shinde;Software+Developer;React+Developer;Aspiring+MERN+Stack+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Reality" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Hello+Everyone!+I'm+Aditya+Shinde;Full+Stack+Java+Developer;Software+Developer;React+Developer;Java+%26+Spring+Boot+Enthusiast;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Reality" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -31,18 +31,18 @@
 
 ## 💫 About Me
 
-Hello Everyone! I'm **Aditya Shinde**, a passionate **Software Developer, React Developer, and Aspiring MERN Stack Developer** from India.
+Hello Everyone! I'm **Aditya Shinde**, a passionate **Full Stack Java Developer, Software Developer, and React Developer** from India.
 
 I enjoy building modern, responsive, and user-friendly web applications, exploring emerging technologies, and transforming innovative ideas into meaningful digital solutions.
 
 - 🔭 Currently working on **React.js projects and an IoT & ML-Based Smart Wearable Pendant**.
-- 🌱 Currently learning **React.js and advanced frontend development**.
-- 🚀 Progressing towards mastering the **MERN Stack**.
-- 👯 Open to collaborating on **Open Source, Frontend, and Full Stack Projects**.
-- 🤝 Exploring **Backend Development, REST APIs, and Scalable Application Architecture**.
-- 💬 Ask me about **HTML, CSS, JavaScript, React.js, Core Java, SQL, Git, and GitHub**.
-- 🎯 My goal is to become a skilled **Full Stack Software Developer** and build impactful web and cross-platform mobile applications.
-- ⚡ Passionate about **Clean Code, Problem Solving, Innovation, and Continuous Learning**.
+- 🌱 Currently learning **React.js, Java, and Full Stack Web Development**.
+- 🚀 Progressing towards mastering **Java Full Stack Development with React.js, Spring Boot, and MySQL**.
+- 👯 Open to collaborating on **Open Source, Frontend, Backend, and Full Stack Development Projects**.
+- 🤝 Exploring **Java Backend Development, REST APIs, Database Integration, and Scalable Application Architecture**.
+- 💬 Ask me about **HTML, CSS, JavaScript, React.js, Core Java, OOP, SQL, MySQL, Git, and GitHub**.
+- 🎯 My goal is to become a proficient **Full Stack Java Software Developer** and build scalable, secure, and impactful applications.
+- ⚡ Passionate about **Clean Code, Problem Solving, Software Engineering, Innovation, and Continuous Learning**.
 
 > Learn. Code. Build. Innovate. Repeat.
 
@@ -54,21 +54,31 @@ I enjoy building modern, responsive, and user-friendly web applications, explori
 
 <div align="center">
 
-### Frontend Development
+### 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend Skills"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Frontend Development Skills"/>
 
-### Programming & Database
+### ☕ Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,mysql&theme=dark" alt="Programming and Database Skills"/>
+<img src="https://skillicons.dev/icons?i=java,js&theme=dark" alt="Programming Languages"/>
 
-### Development Tools
+### 🗄️ Database Management
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database Management"/>
+
+### ⚙️ Development Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vite,vercel&theme=dark" alt="Development Tools"/>
 
-### Currently Exploring & Learning Roadmap
+### 🚀 Java Backend Learning Roadmap
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=dark" alt="MERN Stack Learning Roadmap"/>
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark" alt="Java Backend Learning Roadmap"/>
+
+<br/><br/>
+
+![JDBC](https://img.shields.io/badge/JDBC-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-7AA2F7?style=for-the-badge&logoColor=white)
 
 </div>
 
@@ -76,20 +86,28 @@ I enjoy building modern, responsive, and user-friendly web applications, explori
 
 <!-- ==================== LEARNING JOURNEY ==================== -->
 
-## 🗺️ My Developer Roadmap
+## 🗺️ My Full Stack Java Developer Roadmap
 
 <div align="center">
 
-| Technology | Learning Status |
-|:---|:---|
-| HTML5 | 🟢 Foundation Completed |
-| CSS3 | 🟢 Foundation Completed |
-| JavaScript | 🟢 Fundamentals Completed |
-| React.js | 🔵 Currently Learning |
-| Node.js | 🟡 Upcoming |
-| Express.js | 🟡 Upcoming |
-| MongoDB | 🟡 Upcoming |
-| React Native | 🎯 Future Goal |
+| Technology | Domain | Learning Status |
+|:---|:---|:---|
+| HTML5 | Frontend | 🟢 Foundation Completed |
+| CSS3 | Frontend | 🟢 Foundation Completed |
+| JavaScript | Frontend | 🟢 Fundamentals Completed |
+| React.js | Frontend | 🔵 Currently Learning |
+| Core Java | Programming | 🔵 Strengthening Fundamentals |
+| Object-Oriented Programming | Programming | 🔵 Practicing |
+| SQL & MySQL | Database | 🔵 Strengthening Fundamentals |
+| Advanced Java | Backend | 🟡 Upcoming |
+| JDBC | Database Connectivity | 🟡 Upcoming |
+| Spring Framework | Backend | 🟡 Upcoming |
+| Spring Boot | Backend | 🟡 Upcoming |
+| Hibernate & JPA | ORM | 🟡 Upcoming |
+| REST APIs | Backend | 🟡 Upcoming |
+| Maven | Build Tool | 🟡 Upcoming |
+| Microservices | Architecture | 🎯 Future Goal |
+| React Native | Mobile Development | 🎯 Future Goal |
 
 </div>
 
@@ -101,7 +119,7 @@ I enjoy building modern, responsive, and user-friendly web applications, explori
 
 ### 🌐 Personal Portfolio
 
-A professional portfolio showcasing my technical skills, projects, development journey, and contact information.
+A professional portfolio showcasing my technical skills, projects, software development journey, and contact information.
 
 [![Live Website](https://img.shields.io/badge/Live%20Website-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white)](https://aditya-shinde-portfolio-omega.vercel.app)
 
@@ -202,7 +220,7 @@ Enable this section after configuring the GitHub Actions workflow.
 
 <div align="center">
 
-I'm always open to learning, collaborating, and exploring new opportunities in software development.
+I'm always open to learning, collaborating, and exploring new opportunities in **Java Full Stack Development and Software Engineering**.
 
 **Let's build something meaningful together!**
 
